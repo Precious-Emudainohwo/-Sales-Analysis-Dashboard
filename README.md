@@ -76,3 +76,7 @@ The dashboard includes the following charts:
 ---
 
 
+## Dashboard Preview
+
+![Sales Analysis Dashboard](https://github.com/Precious-Emudainohwo/-Sales-Analysis-Dashboard/blob/main/Dashboard-Preview.png.png)
+
